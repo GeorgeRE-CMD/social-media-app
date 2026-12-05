@@ -1,0 +1,428 @@
+{
+  "info": {
+    "title": "assignment7",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/add-image": {
+      "post": {
+        "summary": "add file",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postAdd-image",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  ""
+                ],
+                "properties": {
+                  "": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "add file"
+      }
+    },
+    "/user/2fa-otp": {
+      "post": {
+        "summary": "send otp 2fa",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUser2fa-otp",
+        "requestBody": {
+          "content": {
+            "text/plain": {}
+          }
+        },
+        "x-fern-sdk-method-name": "send otp 2fa"
+      }
+    },
+    "/user/sign-in": {
+      "post": {
+        "summary": "sign in",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserSign-in",
+        "requestBody": {
+          "content": {
+            "application/json": {}
+          }
+        },
+        "x-fern-sdk-method-name": "sign in"
+      }
+    },
+    "/user/sign-up": {
+      "post": {
+        "summary": "sign up",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserSign-up",
+        "requestBody": {
+          "content": {
+            "application/json": {}
+          }
+        },
+        "x-fern-sdk-method-name": "sign up"
+      }
+    },
+    "/user/add-file": {
+      "post": {
+        "summary": "add file",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserAdd-file",
+        "x-fern-sdk-method-name": "add file"
+      }
+    },
+    "/user/delete/{id}": {
+      "delete": {
+        "summary": "delete",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "",
+            "required": true
+          }
+        ],
+        "operationId": "deleteUserDeleteId",
+        "x-fern-sdk-method-name": "delete"
+      }
+    },
+    "/user/update/{id}": {
+      "patch": {
+        "summary": "update",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "parameters": [
+          {
+            "in": "path",
+            "name": "id",
+            "schema": {
+              "type": "string"
+            },
+            "example": "",
+            "required": true
+          }
+        ],
+        "operationId": "patchUserUpdateId",
+        "x-fern-sdk-method-name": "update"
+      }
+    },
+    "/user/change-email": {
+      "patch": {
+        "summary": "change email",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "patchUserChange-email",
+        "requestBody": {
+          "content": {
+            "application/json": {}
+          }
+        },
+        "x-fern-sdk-method-name": "change email"
+      }
+    },
+    "/user/verifyOtp2fa": {
+      "post": {
+        "summary": "verify otp 2fa",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserVerifyotp2fa",
+        "requestBody": {
+          "content": {
+            "text/plain": {}
+          }
+        },
+        "x-fern-sdk-method-name": "verify otp 2fa"
+      }
+    },
+    "/user/confirm-email": {
+      "post": {
+        "summary": "confirm email",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserConfirm-email",
+        "requestBody": {
+          "content": {
+            "application/json": {}
+          }
+        },
+        "x-fern-sdk-method-name": "confirm email"
+      }
+    },
+    "/user/reset-password": {
+      "post": {
+        "summary": "reset password",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserReset-password",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "firstName",
+                  "lastName",
+                  "email",
+                  "password",
+                  "gender"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "gender": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "email": "mahmoud@example.com",
+                "gender": "male",
+                "lastName": "mahmoud",
+                "password": "pass1234",
+                "firstName": "mahmoud"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "reset password"
+      }
+    },
+    "/user/change-password": {
+      "patch": {
+        "summary": "change password",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "patchUserChange-password",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "firstName",
+                  "lastName",
+                  "email",
+                  "password",
+                  "gender"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "gender": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "email": "mahmoud@example.com",
+                "gender": "male",
+                "lastName": "mahmoud",
+                "password": "pass1234",
+                "firstName": "mahmoud"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "change password"
+      }
+    },
+    "/user/forget-password": {
+      "post": {
+        "summary": "forget password",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserForget-password",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "firstName",
+                  "lastName",
+                  "email",
+                  "password",
+                  "gender"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "gender": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "email": "mahmoud@example.com",
+                "gender": "male",
+                "lastName": "mahmoud",
+                "password": "pass1234",
+                "firstName": "mahmoud"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "forget password"
+      }
+    },
+    "/user/profile_picture": {
+      "post": {
+        "summary": "add profile picture",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "postUserProfile_picture",
+        "x-fern-sdk-method-name": "add profile picture"
+      }
+    },
+    "/user/verify-new-email": {
+      "patch": {
+        "summary": "verify new email",
+        "responses": {
+          "200": {
+            "description": "Successful response"
+          }
+        },
+        "operationId": "patchUserVerify-new-email",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "firstName",
+                  "lastName",
+                  "email",
+                  "password",
+                  "gender"
+                ],
+                "properties": {
+                  "email": {
+                    "type": "string",
+                    "format": "email"
+                  },
+                  "gender": {
+                    "type": "string"
+                  },
+                  "lastName": {
+                    "type": "string"
+                  },
+                  "password": {
+                    "type": "string"
+                  },
+                  "firstName": {
+                    "type": "string"
+                  }
+                }
+              },
+              "example": {
+                "email": "mahmoud@example.com",
+                "gender": "male",
+                "lastName": "mahmoud",
+                "password": "pass1234",
+                "firstName": "mahmoud"
+              }
+            }
+          }
+        },
+        "x-fern-sdk-method-name": "verify new email"
+      }
+    }
+  },
+  "openapi": "3.1.0",
+  "servers": [
+    {
+      "url": "http://localhost:3000"
+    }
+  ]
+}

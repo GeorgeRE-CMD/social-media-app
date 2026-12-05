@@ -1,0 +1,10 @@
+{
+  "desiredContentHash": "0ef3b03cdb401623f8ee2e76500902c216ea7549f82db80ba98c43c626a7d3a0",
+  "docsUrl": "https://george-s-team.docs.buildwithfern.com",
+  "starter": {
+    "repoOwner": "fern-api",
+    "repoName": "docs-starter-internal",
+    "commitSha": "7a136fbd26e750f96d049759bc080129b23e7a5c",
+    "label": "2026-07-layouts-launch"
+  }
+}
